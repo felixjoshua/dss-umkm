@@ -1,10 +1,5 @@
-"""
-views/research.py - Halaman Validasi & Metodologi (opsional, untuk penguji).
+"""Halaman validasi dan analisis model."""
 
-Lapisan akademik yang dipisah dari halaman operasional: studi komparatif
-model, metrik MAE/RMSE/MAPE, ablation study, formula EOQ/ROP, dan pratinjau
-dataset. Halaman ini tidak terdaftar pada navigasi app.py secara default.
-"""
 import streamlit as st
 import pandas as pd
 
