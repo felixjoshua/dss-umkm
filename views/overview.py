@@ -1,9 +1,5 @@
-"""
-views/overview.py - Halaman Ringkasan Operasional.
+"""Halaman ringkasan operasional."""
 
-Ditujukan untuk pemilik UMKM: bahasa sehari-hari, tanpa rumus dan istilah
-teknis (MAPE, EOQ, sigma).
-"""
 import streamlit as st
 
 from components import ui, charts
