@@ -1,14 +1,4 @@
-"""
-config.py - Parameter domain (sumber acuan tunggal).
-
-Isi: identitas studi kasus, produk & base demand (Sec. 3.2.2), bahan baku +
-parameter EOQ/ROP (Sec. 3.6.4), Bill of Materials (Sec. 3.6.3), parameter
-simulasi data sintetis, dan palet warna dashboard.
-
-Nilai di sini adalah default prototipe. Saat sistem berjalan, produk, bahan
-baku, stok, dan BOM dibaca dari database (data/store.py) yang dapat diubah
-sendiri oleh pemilik UMKM lewat halaman Manajemen.
-"""
+"""Parameter produk, bahan baku, model, dan tampilan aplikasi."""
 
 # IDENTITAS STUDI KASUS
 STUDI_KASUS = {
