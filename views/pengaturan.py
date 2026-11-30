@@ -1,13 +1,5 @@
-"""
-views/pengaturan.py - Halaman Manajemen & Pengaturan.
+"""Halaman pengelolaan produk, stok, resep, dan kalender libur."""
 
-Tempat pemilik UMKM mengelola data master sendiri lewat browser, tanpa
-menyentuh kode: produk, bahan baku & stok, resep (BOM), pencatatan penjualan
-harian, dan panjang window tiap hari libur.
-
-Semua perubahan tersimpan di database lokal (data/store.py) dan langsung
-dipakai modul forecasting dan inventori.
-"""
 import streamlit as st
 import pandas as pd
 
