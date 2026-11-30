@@ -1,10 +1,5 @@
-"""
-views/inventory.py - Halaman Stok & Pembelian.
+"""Halaman stok dan pembelian bahan baku."""
 
-Menampilkan status stok, daftar belanja, dan perkiraan kebutuhan bahan baku.
-Yang ditampilkan adalah hasil keputusan (beli apa, berapa, kapan); rumus
-EOQ/ROP dihitung di core/inventory.py.
-"""
 import streamlit as st
 import pandas as pd
 

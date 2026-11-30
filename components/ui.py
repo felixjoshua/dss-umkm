@@ -1,8 +1,5 @@
-"""
-components/ui.py - Tema visual dan komponen UI yang dipakai berulang.
+"""Tema dan komponen tampilan Streamlit."""
 
-Tema light, tanpa emoji; status disampaikan lewat warna dan label teks.
-"""
 import streamlit as st
 from config import WARNA
 

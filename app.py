@@ -1,11 +1,5 @@
-"""
-app.py - Entry point Streamlit.
+"""Aplikasi utama DSS UMKM berbasis Streamlit."""
 
-Prototipe Decision Support System (DSS) manajemen stok UMKM sektor wisata.
-Studi kasus: UMKM Olahan Stroberi, Desa Wisata Alamendah, Ciwidey.
-
-Jalankan:  streamlit run app.py
-"""
 import streamlit as st
 
 from components import ui

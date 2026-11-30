@@ -1,10 +1,5 @@
-"""
-views/forecasting.py - Halaman Perkiraan Penjualan.
+"""Halaman perkiraan penjualan."""
 
-Menampilkan perkiraan dari model terpilih untuk horizon 7/14/30 hari beserta
-alasan ramai/sepi tiap hari. Pemilihan model dan metrik teknis sengaja tidak
-ditampilkan di sini.
-"""
 import json
 from pathlib import Path
 
