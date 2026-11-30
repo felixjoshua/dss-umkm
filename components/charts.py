@@ -1,8 +1,5 @@
-"""
-components/charts.py - Helper grafik Plotly.
+"""Fungsi pembuat grafik untuk dashboard."""
 
-Semua grafik memakai palet warna dari config.WARNA.
-"""
 import plotly.graph_objects as go
 import pandas as pd
 from config import WARNA, MODEL
