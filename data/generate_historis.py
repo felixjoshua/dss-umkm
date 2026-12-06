@@ -2,7 +2,7 @@
 data/generate_historis.py - Riwayat sintetis untuk produk yang baru ditambah.
 
 Produk baru belum punya riwayat penjualan, padahal model butuh lag/rolling.
-Modul ini membangkitkan 1.096 hari riwayat (2023-01-01 s/d 2025-12-31) dengan
+generate 1.096 hari riwayat (2023-01-01 s/d 2025-12-31) dengan
 formula yang sama seperti Sec. 3.2.2:
 
     y_t = mu * (1 + S_weekly(t) + H(t) + W(t)) + eps_t
