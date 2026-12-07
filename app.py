@@ -48,11 +48,6 @@ with st.sidebar:
         f"<b>Horizon</b><br>7 hari ke depan (utama) serta 14/30 hari ke depan</div>",
         unsafe_allow_html=True,
     )
-    st.markdown(
-        "<div style='position:fixed;bottom:14px;font-size:.7rem;color:#9AA5B1;'>"
-        "Prototipe penelitian S1 · bukan data produksi</div>",
-        unsafe_allow_html=True,
-    )
 
 # --- ROUTER
 PAGES = {
