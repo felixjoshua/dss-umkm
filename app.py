@@ -44,7 +44,6 @@ with st.sidebar:
     st.markdown(
         f"<div style='font-size:.78rem;color:#6B7785;line-height:1.5;'>"
         f"<b>Studi kasus</b><br>{STUDI_KASUS['lokasi']}<br><br>"
-        f"<b>Model terbaik</b><br>{MODEL[MODEL_TERBAIK]['label']}<br>"
         f"<b>Horizon</b><br>7 hari ke depan (utama) serta 14/30 hari ke depan</div>",
         unsafe_allow_html=True,
     )
