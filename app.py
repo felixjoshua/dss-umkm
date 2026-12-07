@@ -9,7 +9,7 @@ from views import overview, forecasting, inventory, pengaturan
 
 st.set_page_config(
     page_title="DSS UMKM — Supply Chain & Demand Forecasting",
-    page_icon="📦", layout="wide", initial_sidebar_state="expanded",
+    layout="wide", initial_sidebar_state="expanded",
 )
 ui.inject()
 
